@@ -105,7 +105,7 @@ POST /group
     ```json
       {
         "status" : "Group create",
-        "uri": `/ciborg/api/group/1`
+        "uri": "/ciborg/api/group/1"
       }
     ```
   
