@@ -140,7 +140,7 @@ PUT /group/:id
     ```json
       {
         "status" : "group updated",
-        "uri": `/ciborg/api/group/1`
+        "uri": "/ciborg/api/group/1"
       }
     ```
 
