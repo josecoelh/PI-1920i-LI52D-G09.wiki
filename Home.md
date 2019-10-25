@@ -30,15 +30,15 @@ GET /popular
           {
             "name": "name_1",
             "description": "description of game 1",
-            "price": 1
+            "price": 1,
             "rating": 1.0
           },
           {
            "name": "name_2",
             "description": "description of game 2",
-            "price": 2
+            "price": 2,
             "rating": 2.0
-          },
+          }
          ]
       }
     ```
