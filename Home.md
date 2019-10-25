@@ -144,7 +144,7 @@ PUT /group/:id
     ```json
       {
         "status" : "group updated",
-        "uri": `/b4/api/group/1`
+        "uri": `/ciborg/api/group/1`
       }
     ```
 
@@ -174,7 +174,7 @@ DELETE /group/:id
     ```json
       {
         "status" : "group deleted",
-        "uri": `/b4/api/group/1`
+        "uri": `/ciborg/api/group/1`
       }
     ```
 
@@ -205,7 +205,7 @@ PUT /group/:id/:game-id
     ```json
       {
         "status" : "Game associated with a group deleted",
-        "uri": `/b4/api/group/2`
+        "uri": `/ciborg/api/group/2`
       }
     ```
 
@@ -229,7 +229,7 @@ Every time the request contains a URI with and invalid QueryString or a Body wit
   ```json
       {
         "error": "The request query string is invalid",
-        "uri": "/b4/api/group/?InvalidQueryString",
+        "uri": "/ciborg/api/group/?InvalidQueryString",
       }
   ```
 
@@ -242,6 +242,6 @@ Every time the request contains a URI for a resource not managed by the API, the
   ```json
       {
         "error": "Resource not found",
-        "uri": "/b4/api/group/notfoundbundle",
+        "uri": "/ciborg/api/group/notfoundbundle",
       }
   ```
