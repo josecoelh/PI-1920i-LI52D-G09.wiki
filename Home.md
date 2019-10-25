@@ -201,7 +201,7 @@ PUT /group/:id/:game-id
     ```json
       {
         "status" : "Game associated with a group deleted",
-        "uri": `/ciborg/api/group/2`
+        "uri": "/ciborg/api/group/2"
       }
     ```
 
@@ -209,10 +209,10 @@ PUT /group/:id/:game-id
     - 404 (see Common Error Handling section)
 ---
 
-## Associate a Game with a Group
+## Get Game List with specified duration
 
 ```http
-PUT /group/:id/:min-dur/:max-dur
+GET /group/:id/:min-dur/:max-dur
 ```
 - Request:
   - Path parameters:
@@ -228,10 +228,22 @@ PUT /group/:id/:min-dur/:max-dur
 
     ```json
         {
-         "name": "name_1",
+          {
+        "Games": [
+          {
+            "name": "name_1",
             "description": "description of game 1",
             "price": 1,
-            "rating": 1.0  
+            "rating": 1.0
+          },
+          {
+           "name": "name_2",
+            "description": "description of game 2",
+            "price": 2,
+            "rating": 2.0
+          }
+         ]
+      } 
         }
     ```
 
