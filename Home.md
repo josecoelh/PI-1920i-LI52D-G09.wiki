@@ -228,7 +228,6 @@ GET /group/:id/:min-dur/:max-dur
 
     ```json
         {
-          {
         "Games": [
           {
             "name": "name_1",
