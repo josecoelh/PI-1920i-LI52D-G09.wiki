@@ -79,8 +79,8 @@ GET /search/:name
 
 ---
 
-## Manage Group
-Manage a group with your favorite games
+## Create Group
+Create a group with your favorite games
 
 ```http
 POST /group
