@@ -90,7 +90,7 @@ POST /group
   {
     "name": "group",
     "description": "description of group 1"
-  },  
+  }
 
 ```
 
@@ -170,7 +170,7 @@ DELETE /group/:id
     ```json
       {
         "status" : "group deleted",
-        "uri": `/ciborg/api/group/1`
+        "uri": "/ciborg/api/group/1"
       }
     ```
 
