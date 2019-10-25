@@ -67,7 +67,6 @@ GET /search/:name
             "description": "description of game 1",
             "price": 1,
             "rating": 1.0  
-            {
         }
     ```
 
