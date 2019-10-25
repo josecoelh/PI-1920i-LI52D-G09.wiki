@@ -207,7 +207,37 @@ PUT /group/:id/:game-id
 
   - Errors:
     - 404 (see Common Error Handling section)
-  
+---
+
+## Associate a Game with a Group
+
+```http
+PUT /group/:id/:min-dur/:max-dur
+```
+- Request:
+  - Path parameters:
+    - id - The group id
+    - min - minimum game duration
+    - max - maximum game duration
+  - Body: none
+- Response:
+  - Success:
+    - Status code: 200
+    - Content-Type: application/json
+    - Body:
+
+    ```json
+        {
+         "name": "name_1",
+            "description": "description of game 1",
+            "price": 1,
+            "rating": 1.0  
+        }
+    ```
+
+  - Errors:
+    - 400 and 404 (see Common Error Handling section)
+
 ---
 
 ## Common Error Handling
