@@ -105,7 +105,7 @@ POST /group
     ```json
       {
         "status" : "Group create",
-        "uri": "/ciborg/api/group/1"
+        "uri": "/group/1"
       }
     ```
   
@@ -149,7 +149,7 @@ PUT /group/:id
   
 ---
 
-## Delete a Bundle
+## Delete a Group
 
 ```http
 DELETE /group/:id
