@@ -129,7 +129,7 @@ GET /group/:id
     "index": "group",
     "name": "group Name",
     "description" : "group description"
-    "_id": "group_ID",
+    "_id" : "group_ID",
     "games": [
               {
             "name": "game_name_1",
