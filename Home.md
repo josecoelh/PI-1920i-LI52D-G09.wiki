@@ -223,13 +223,13 @@ DELETE /group/:id
 ## Associate a Game with a Group
 
 ```http
-PUT /group/:id/:game-id
+PUT /group/:id/:game-name
 ```
 
 - Request:
   - Path parameters:
     - id - The Group identifier
-    - game-id - The game identifier
+    - game-name - The game's name
   - Content-Type: application/json
   - Body: none
 
