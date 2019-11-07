@@ -126,8 +126,9 @@ GET /group/:id
     - Body:
    ```json
  {
-    "_index": "group",
-    "_type": "_doc",
+    "index": "group",
+    "name": "group Name",
+    "description" : "group description"
     "_id": "group_ID",
     "games": [
               {
