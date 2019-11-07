@@ -146,7 +146,65 @@ GET /group/:id
     - 400 and 404 (see Common Error Handling section)
   
 ---
+---  
+## Get all Groups 
 
+```http
+GET /groups/
+```
+   - Request:
+      - Content-Type: application/json
+       - Body: none
+   - Response:
+  - Success:
+    - Status code: 200
+    - Content-Type: application/json
+    - Body:
+   ```json
+{[
+ {
+    "index": "group",
+    "name": "group Name",
+    "description" : "group description",
+    "_id" : "group_ID",
+    "games": [
+              {
+            "name": "game_name_1",
+            "description": "description of game 1",
+            "max_playtime": 1
+          },
+          {
+           "name": "game_name_2",
+            "description": "description of game 2",
+            "max_playtime": 1
+          }
+         ]
+    },
+{
+    "index": "group",
+    "name": "group Name",
+    "description" : "group description",
+    "_id" : "group_ID",
+    "games": [
+              {
+            "name": "game_name_1",
+            "description": "description of game 1",
+            "max_playtime": 1
+          },
+          {
+           "name": "game_name_2",
+            "description": "description of game 2",
+            "max_playtime": 1
+          }
+         ]
+    }
+ ]
+}
+   ```
+
+   - Errors:
+    - 400 and 404 (see Common Error Handling section)
+  
 ## Update a Group
 
 ```http
