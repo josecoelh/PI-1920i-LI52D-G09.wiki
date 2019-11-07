@@ -119,18 +119,17 @@ GET /group/:id
         - id - The group identifier´
       - Content-Type: application/json
        - Body: none
-   -Response 
-    - body: 
+   - Response:
+  - Success:
+    - Status code: 200
+    - Content-Type: application/json
+    - Body:
    ```json
  {
     "_index": "group",
     "_type": "_doc",
     "_id": "group_ID",
     "games": [
- {
-        "name": "group Name",
-        "description": "description of group",
-        "games": [
               {
             "name": "game_name_1",
             "description": "description of game 1",
@@ -145,15 +144,11 @@ GET /group/:id
           }
          ]
     }
-}  
+   ```
 
-    
-
-
-
-```
-
-
+   - Errors:
+    - 400 and 404 (see Common Error Handling section)
+  
 ---
 
 ## Update a Group
