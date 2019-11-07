@@ -218,7 +218,7 @@ DELETE /group/:id
 ## Associate a Game with a Group
 
 ```http
-PUT /group/:id/:game-name
+PUT /group/:id/game/:game-name
 ```
 
 - Request:
@@ -247,7 +247,7 @@ PUT /group/:id/:game-name
 ## Remove a game from  a Group
 
 ```http
-DELETE /group/:id/:game-name
+DELETE /group/:id/game/:game-name
 ```
 
 - Request:
