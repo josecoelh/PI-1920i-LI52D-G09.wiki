@@ -146,8 +146,8 @@ GET /group/:id
     }
    ```
 
-   - Errors:
-    - 400 and 404 (see Common Error Handling section)
+    - Errors:
+     - 400 and 404 (see Common Error Handling section)
   
 ---
 
