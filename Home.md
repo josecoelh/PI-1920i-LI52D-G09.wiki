@@ -244,6 +244,35 @@ PUT /group/:id/:game-name
   - Errors:
     - 404 (see Common Error Handling section)
 ---
+## Remove a game from  a Group
+
+```http
+PUT /group/:id/:game-name
+```
+
+- Request:
+  - Path parameters:
+    - id - The Group identifier
+    - game-name - The game's name
+  - Content-Type: application/json
+  - Body: none
+
+- Response:
+  - Success:
+    - Status code: 200
+    - Content-Type: application/json
+    - Body example:
+ 
+    ```json
+      {
+        "status" : "Game removed from group",
+        "uri": "/ciborg/api/group/1"
+      }
+    ```
+
+  - Errors:
+    - 404 (see Common Error Handling section)
+---
 
 ## Get Game List with specified duration
 
