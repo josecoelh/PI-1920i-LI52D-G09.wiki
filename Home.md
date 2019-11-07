@@ -241,8 +241,8 @@ PUT /group/:id/:game-id
  
     ```json
       {
-        "status" : "Game associated with a group deleted",
-        "uri": "/ciborg/api/group/2"
+        "status" : "Game associated with a group",
+        "uri": "/ciborg/api/group/1"
       }
     ```
 
