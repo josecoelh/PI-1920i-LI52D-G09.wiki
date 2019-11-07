@@ -108,7 +108,52 @@ POST /group
         "uri": "/group/1"
       }
     ```
-  
+---  
+## Get Group Details
+
+```http
+GET /group/:id
+```
+   - Request:
+      - Path parameters:
+        - id - The group identifier´
+      - Content-Type: application/json
+       - Body: none
+   -Response 
+    - body: 
+   ```json
+ {
+    "_index": "group",
+    "_type": "_doc",
+    "_id": "group_ID",
+    "games": [
+ {
+        "name": "group Name",
+        "description": "description of group",
+        "games": [
+              {
+            "name": "game_name_1",
+            "description": "description of game 1",
+            "price": 1,
+            "rating": 1.0
+          },
+          {
+           "name": "game_name_2",
+            "description": "description of game 2",
+            "price": 2,
+            "rating": 2.0
+          }
+         ]
+    }
+}  
+
+    
+
+
+
+```
+
+
 ---
 
 ## Update a Group
