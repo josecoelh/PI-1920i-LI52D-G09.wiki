@@ -247,7 +247,7 @@ PUT /group/:id/:game-name
 ## Remove a game from  a Group
 
 ```http
-PUT /group/:id/:game-name
+DELETE /group/:id/:game-name
 ```
 
 - Request:
