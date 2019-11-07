@@ -30,12 +30,12 @@ GET /popular
           {
             "name": "name_1",
             "description": "description of game 1",
-            "max_duration": 1
+            "max_playtime": 1
           },
           {
            "name": "name_2",
             "description": "description of game 2",
-            "max_duration": 1
+            "max_playtime": 1
           }
          ]
       }
@@ -62,9 +62,8 @@ GET /search/:name
     ```json
         {
          "name": "name_1",
-            "description": "description of game 1",
-            "price": 1,
-            "max_duration": 1
+         "description": "description of game 1",
+         "max_playtime": 1
         }
     ```
 
@@ -132,12 +131,12 @@ GET /group/:id
               {
             "name": "game_name_1",
             "description": "description of game 1",
-            "max_duration": 1
+            "max_playtime": 1
           },
           {
            "name": "game_name_2",
             "description": "description of game 2",
-            "max_duration": 1
+            "max_playtime": 1
           }
          ]
     }
@@ -269,12 +268,12 @@ GET /group/:id/:min-dur/:max-dur
           {
             "name": "name_1",
             "description": "description of game 1",
-      "max_duration": 1
+            "max_playtime": 1
           },
           {
            "name": "name_2",
             "description": "description of game 2",
-            "max_duration": 1
+            "max_playtime": 1
           }
          ]
       } 
